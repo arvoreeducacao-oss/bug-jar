@@ -1,6 +1,6 @@
 {
   "name": "@arvoretech/bug-jar",
-  "version": "0.7.3",
+  "version": "0.7.4",
   "description": "Capture everything for non-technical people to help debug. One script tag, zero config.",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
@@ -33,7 +33,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/arvoreeducacao/bug-jar"
+    "url": "https://github.com/arvoreeducacao-oss/bug-jar"
   },
   "packageManager": "pnpm@10.28.1",
   "publishConfig": {
